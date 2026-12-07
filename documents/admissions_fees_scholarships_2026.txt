@@ -1,0 +1,36 @@
+NOVAWOOD INSTITUTE OF TECHNOLOGY & SCIENCES (NITS)
+ADMISSIONS, FEE STRUCTURE & SCHOLARSHIPS 2026-27
+
+1. ADMISSION PROCEDURES
+- Undergraduate (B.Tech - 4 Years):
+  70% of seats filled via State Engineering Entrance Counseling (EAPCET / JEE Main rank).
+  30% of seats filled under Institutional Merit / Management Quota based on 10+2 PCM aggregate (minimum 60%) and JEE/EAPCET score.
+  Required Documents: 10th & 12th Marksheets, Transfer Certificate, Entrance Rank Card, Aadhaar/Government ID, 6 passport photographs, Income/Caste Certificate (if applicable).
+- Postgraduate (M.Tech - 2 Years):
+  Admission through GATE score or PGECET rank. Minimum 55% aggregate in B.E./B.Tech.
+
+2. ANNUAL FEE STRUCTURE (INR PER ACADEMIC YEAR)
+- B.Tech Tuition Fee (CSE, AI & ML, Data Science, IT, ECE): INR 1,35,000
+- B.Tech Tuition Fee (Mechanical, Civil): INR 1,15,000
+- M.Tech Tuition Fee (All Specializations): INR 95,000
+- One-Time Admission & Caution Deposit (Refundable): INR 10,000
+- Annual Examination & Lab Resource Fee: INR 8,500
+- Hostel Fee (Twin-Sharing Non-AC + Mess): INR 92,000 / year
+- Hostel Fee (Twin-Sharing AC + Mess): INR 1,24,000 / year
+- Hostel Fee (Triple-Sharing Non-AC + Mess): INR 78,000 / year
+
+3. FEE PAYMENT & REFUND POLICY
+- Tuition fees may be paid in two semester installments before July 15 (Odd Semester) and December 20 (Even Semester).
+- Late payment attracts INR 100 per day after a 7-day grace period.
+- Withdrawals before classes commence receive a 100% tuition refund minus INR 1,000 processing fee per AICTE guidelines.
+
+4. SCHOLARSHIPS & FINANCIAL AID
+- NITS Chancellor Merit Scholarship:
+  100% tuition waiver for students ranked in the top 500 of JEE Main or top 1,000 of State EAPCET.
+  50% tuition waiver for Semester CGPA >= 9.40 with zero backlogs.
+- Need-Based Tuition Assistance:
+  Up to 50% fee concession for families with annual income below INR 4,00,000 and student CGPA >= 7.50.
+- Women in STEM Fellowship:
+  INR 25,000 annual grant for top 20 female students entering CSE, AI & ML, or ECE.
+- Government Post-Matric Scholarships:
+  Facilitated through the State e-PASS portal; Scholarship Cell (Room A-104) assists with verification.

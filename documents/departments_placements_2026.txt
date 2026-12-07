@@ -1,0 +1,27 @@
+NOVAWOOD INSTITUTE OF TECHNOLOGY & SCIENCES (NITS)
+DEPARTMENTS, COURSES, FACULTY & PLACEMENTS 2026-27
+
+1. ACADEMIC DEPARTMENTS & CORE SUBJECTS
+- Computer Science & Engineering (CSE) — HOD: Dr. Ananya Deshmukh (ananya.deshmukh@nits.edu.in)
+  Intake: 240 seats. Key Subjects: CS201 Data Structures & Algorithms, CS301 Operating Systems, CS302 Database Management Systems, CS304 Computer Networks, CS401 Compiler Design, CS405 Distributed Systems.
+- CSE (Artificial Intelligence & Machine Learning) — HOD: Dr. Vikramaditya Rao (vikram.rao@nits.edu.in)
+  Intake: 180 seats. Key Subjects: AI202 Probability & Linear Algebra for AI, AI301 Machine Learning, AI303 Deep Learning & Neural Networks, AI305 Natural Language Processing, AI402 Retrieval-Augmented Systems & LLMs, AI404 Computer Vision.
+- Information Technology (IT) — HOD: Dr. Meera Krishnan (meera.krishnan@nits.edu.in)
+  Intake: 120 seats. Key Subjects: IT204 Web Engineering, IT301 Cloud Computing & DevOps, IT303 Information Security, IT401 Enterprise Microservices.
+- Electronics & Communication Engineering (ECE) — HOD: Dr. Rajeshwar Kulkarni (rajeshwar.k@nits.edu.in)
+  Intake: 120 seats. Key Subjects: EC201 Signals & Systems, EC301 VLSI Design, EC304 Embedded Systems & IoT, EC401 Digital Signal Processing.
+- Mechanical Engineering (ME) — HOD: Dr. Siddharth Nair (siddharth.nair@nits.edu.in)
+  Intake: 60 seats. Key Subjects: ME201 Thermodynamics, ME302 CAD/CAM & Robotics, ME305 Fluid Mechanics.
+
+2. TRAINING & PLACEMENT CELL
+- Placement Officer: Prof. Kavitha Menon | placements@nits.edu.in | Block B, Room 202.
+- 2025-26 Placement Highlights:
+  Overall Placement Rate: 93.4% across eligible students.
+  Highest Package Offered: INR 44.0 LPA (Software & AI Research Role).
+  Average Package (CSE / AI & ML / IT): INR 11.2 LPA.
+  Overall Campus Average Package: INR 8.9 LPA.
+  Median Package: INR 7.8 LPA.
+  Total Recruiting Companies: 148 companies.
+- Top Recruiters: Microsoft, Google, Amazon, ServiceNow, Qualcomm, Deloitte, Adobe, Oracle, TCS Digital, Infosys Specialist Programmer, Bosch, L&T.
+- Placement Readiness Program:
+  Starts in Semester 5 with weekly DSA coding bootcamps, mock technical interviews, aptitude workshops, and summer internship drives.
